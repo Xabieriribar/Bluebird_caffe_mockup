@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system — Bluebird Café</title>
+  <meta name="description" content="Le design system du Bluebird Café : couleurs, typographie, composants et règles d'usage, tirés de la salle elle-même.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/bluebird.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Bluebird Café</span>
+        <span class="brand__sub">Design system</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu-principal">
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <div class="site-nav__menu" id="menu-principal">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="index.html">Accueil</a></li>
+            <li><a class="site-nav__link" href="#couleurs">Couleurs</a></li>
+            <li><a class="site-nav__link" href="#typo">Typographie</a></li>
+            <li><a class="site-nav__link" href="#composants">Composants</a></li>
+            <li><a class="site-nav__link" href="#imagerie">Imagerie</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <section class="page-hero on-dark">
+      <div class="container page-hero__inner">
+        <hr class="copper-rule" aria-hidden="true">
+        <div>
+          <span class="eyebrow eyebrow--on-dark">Identité visuelle</span>
+          <h1>Le design system Bluebird</h1>
+          <p class="lead">Chaque couleur de cette interface existe dans la salle : les murs bleu pétrole, la colonne de cuivre, la devanture verte, l'enseigne crème, la lumière des ampoules en laiton.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="couleurs">
+      <div class="container">
+        <span class="eyebrow">01 · Couleurs</span>
+        <h2 class="section__title">Une palette relevée sur place</h2>
+        <h3 style="font-size: var(--text-xl);">Pétrole — les murs</h3>
+        <div class="ds-swatches">
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#0d1d24"></div><div class="ds-swatch__meta"><strong>petrol-950</strong><br>#0D1D24 · fonds sombres</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#132933"></div><div class="ds-swatch__meta"><strong>petrol-900</strong><br>#132933 · pied de page</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#2c5260"></div><div class="ds-swatch__meta"><strong>petrol-700</strong><br>#2C5260 · le mur lui-même</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#8fb0ba"></div><div class="ds-swatch__meta"><strong>petrol-300</strong><br>#8FB0BA · texte secondaire sur sombre</div></div>
+        </div>
+        <h3 style="font-size: var(--text-xl);">Cuivre &amp; laiton — la colonne, le bar, la lumière</h3>
+        <div class="ds-swatches">
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#94512e"></div><div class="ds-swatch__meta"><strong>copper-700</strong><br>#94512E · liens, survols</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#b0663c"></div><div class="ds-swatch__meta"><strong>copper-600</strong><br>#B0663C · accent principal, CTA</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#c77e48"></div><div class="ds-swatch__meta"><strong>copper-500</strong><br>#C77E48 · dégradé colonne</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#e2a85b"></div><div class="ds-swatch__meta"><strong>brass</strong><br>#E2A85B · focus, accents sur sombre</div></div>
+        </div>
+        <h3 style="font-size: var(--text-xl);">Vert bouteille &amp; crème — la devanture, l'enseigne</h3>
+        <div class="ds-swatches">
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#223227"></div><div class="ds-swatch__meta"><strong>green-900</strong><br>#223227 · bandeau d'enseigne (header)</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#18241c"></div><div class="ds-swatch__meta"><strong>green-950</strong><br>#18241C · ardoises</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#f6f1e5"></div><div class="ds-swatch__meta"><strong>cream-50</strong><br>#F6F1E5 · fond de page, cartes</div></div>
+          <div class="ds-swatch"><div class="ds-swatch__chip" style="background:#1b272b"></div><div class="ds-swatch__meta"><strong>ink-900</strong><br>#1B272B · texte sur clair</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="typo" style="padding-top: 0;">
+      <div class="container">
+        <span class="eyebrow">02 · Typographie</span>
+        <h2 class="section__title">Trois voix, trois matières</h2>
+        <div class="ds-specimen">
+          <p class="eyebrow" style="margin-bottom: var(--sp-2);">Fraunces · titres — l'enseigne de la façade</p>
+          <p style="font-family: var(--font-display); font-size: var(--text-3xl); line-height: 1.1; margin: 0;">Comme à la maison, au cœur de Lausanne</p>
+        </div>
+        <div class="ds-specimen">
+          <p class="eyebrow" style="margin-bottom: var(--sp-2);">Karla · texte courant — la voix de service, claire et amicale</p>
+          <p style="margin: 0; max-width: 40em;">Le Bluebird est un café-restaurant-bar idéalement situé au cœur de la ville de Lausanne. Sa salle chaleureuse se prête à des moments de convivialité.</p>
+        </div>
+        <div class="ds-specimen">
+          <p class="eyebrow" style="margin-bottom: var(--sp-2);">Caveat · notes à la craie — les ardoises de la vitrine, avec parcimonie</p>
+          <p class="chalk-note" style="margin: 0;">Fait maison, avec amour.</p>
+        </div>
+        <p class="carte__note">Échelle : 12 / 14 / 17 / 20 / 26 / 34 / 48 px + héros fluide. L'espacement des capitales de l'enseigne (0.22em) est réservé à la marque et aux eyebrows.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="composants" style="padding-top: 0;">
+      <div class="container">
+        <span class="eyebrow">03 · Composants</span>
+        <h2 class="section__title">Les pièces de la salle</h2>
+
+        <h3 style="font-size: var(--text-xl);">La colonne de cuivre — élément signature</h3>
+        <p style="max-width: 46em;">La colonne cuivrée qui traverse la salle structure aussi les pages : elle sépare le héros en deux, marque chaque entrée des bandeaux d'information et souligne les en-têtes de cartes.</p>
+        <hr class="copper-rule copper-rule--h" aria-hidden="true">
+
+        <h3 style="font-size: var(--text-xl);">Boutons</h3>
+        <p style="display: flex; flex-wrap: wrap; gap: var(--sp-3); align-items: center;">
+          <a class="btn btn--copper" href="#composants">Réserver une table</a>
+          <a class="btn btn--ghost-dark" href="#composants">Découvrir le menu</a>
+        </p>
+
+        <h3 style="font-size: var(--text-xl); margin-top: var(--sp-6);">Ligne de carte (plat + prix)</h3>
+        <div class="carte" style="margin-bottom: var(--sp-6);">
+          <ul class="dish-list">
+            <li class="dish">
+              <span class="dish__name">Bluebird burger</span>
+              <span class="dish__price">25</span>
+              <p class="dish__desc">Pain brioché, bœuf suisse, gruyère, oignons frits, salade, red mayo, patates aux herbes</p>
+            </li>
+          </ul>
+        </div>
+
+        <h3 style="font-size: var(--text-xl);">Ardoise (horaires)</h3>
+        <div class="chalkboard" style="max-width: 32rem;">
+          <h4 class="chalkboard__title" style="margin-top: 0;">Nos horaires</h4>
+          <table class="hours-table">
+            <tbody>
+              <tr class="is-closed"><th scope="row">Lundi – Mardi</th><td>fermé</td></tr>
+              <tr><th scope="row">Mercredi – Samedi</th><td>10:00 – 00:00</td></tr>
+              <tr class="is-brunch"><th scope="row">Dimanche</th><td>10:00 – 15:00 · brunch</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="imagerie" style="padding-top: 0;">
+      <div class="container">
+        <span class="eyebrow">04 · Imagerie</span>
+        <h2 class="section__title">La vraie salle, les vraies assiettes</h2>
+        <p style="max-width: 46em;">Aucune photo de banque d'images : le bar en cuivre, les chaises bistrot, les assiettes servies. Les photos d'ambiance portent les fonds sombres (avec voile pétrole à 55–92 %) ; les assiettes vivent sur fond crème, en pleine lumière.</p>
+        <div class="card-row">
+          <div class="offer-card"><div class="offer-card__media"><img src="assets/img/bar-copper.jpg" alt="Le bar en cuivre du Bluebird" loading="lazy"></div><div class="offer-card__body"><p>Ambiance — héros et bandeaux sombres</p></div></div>
+          <div class="offer-card"><div class="offer-card__media"><img src="assets/img/burrata-table-marbre.jpg" alt="Burrata sur table en marbre" loading="lazy"></div><div class="offer-card__body"><p>Assiettes — cartes et sections claires</p></div></div>
+          <div class="offer-card"><div class="offer-card__media"><img src="assets/img/facade.jpg" alt="La devanture verte du Bluebird Café" loading="lazy"></div><div class="offer-card__body"><p>La devanture — page contact, repère du lieu</p></div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__bottom" style="border-top: 0; padding-top: 0;">
+        <p>© 2026 Bluebird Café — Design system v1</p>
+        <p><a href="index.html">← Retour au site</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
