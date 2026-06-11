@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bluebird Café — Restaurant, bar &amp; brunch à Lausanne</title>
+  <meta name="description" content="Café-restaurant-bar au cœur de Lausanne. Cuisine méditerranéenne comme à la maison, brunch le week-end, cocktails le soir. Rue Centrale 29, 1003 Lausanne.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/bluebird.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Bluebird Café</span>
+        <span class="brand__sub">Lunch · Dinner · Brunch</span>
+      </a>
+      <nav class="site-nav" aria-label="Navigation principale">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="menu-principal">
+          <span class="nav-toggle__label">Menu</span>
+        </button>
+        <div class="site-nav__menu" id="menu-principal">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" aria-current="page" href="index.html">Accueil</a></li>
+            <li><a class="site-nav__link" href="menu.html">Menu</a></li>
+            <li><a class="site-nav__link" href="brunch.html">Brunch</a></li>
+            <li><a class="site-nav__link" href="evenements.html">Événements</a></li>
+            <li><a class="site-nav__link" href="contact.html">Contact</a></li>
+          </ul>
+          <a class="btn btn--copper site-nav__cta" href="reservations.html">Réserver</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Hero : la salle, coupée par la colonne de cuivre -->
+    <section class="hero on-dark">
+      <div class="hero__content">
+        <span class="eyebrow eyebrow--on-dark">Café · Restaurant · Bar — Rue Centrale 29, Lausanne</span>
+        <h1 class="hero__title">Comme à la maison, <em>au cœur de Lausanne</em></h1>
+        <p class="hero__lead lead">Une salle chaleureuse, une cuisine méditerranéenne saine et de qualité, des cocktails maison — et l'incontournable brunch du week-end.</p>
+        <div class="hero__actions">
+          <a class="btn btn--copper" href="https://bookings.zenchef.com/results?rid=365057&amp;pid=1001" rel="noopener">Réserver une table</a>
+          <a class="btn btn--ghost" href="menu.html">Découvrir le menu</a>
+        </div>
+        <p class="hero__hours">Mer – Sam <strong>10:00 – 00:00</strong> &nbsp;·&nbsp; Dim <strong>10:00 – 15:00</strong> &nbsp;·&nbsp; Brunch <strong>sam &amp; dim</strong></p>
+      </div>
+      <div class="copper-rule" aria-hidden="true"></div>
+      <div class="hero__media">
+        <img src="assets/img/bar-copper.jpg" alt="Le bar du Bluebird Café : comptoir en cuivre, murs bleu pétrole et étagères de bouteilles sous une lumière chaude" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- La maison -->
+    <section class="section">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">La maison</span>
+          <h2 class="section__title">Un café-restaurant-bar à l'ambiance cosy et branchée</h2>
+          <p>Le Bluebird est idéalement situé au cœur de la ville de Lausanne. Sa salle chaleureuse se prête à des moments de convivialité avec une note de décontraction, autour de délicieux plats issus de la culture méditerranéenne, sains et de qualité, concoctés « comme à la maison » par nos chefs.</p>
+          <p>Lunch, dîner, cocktails savoureux — sans oublier le brunch du samedi et du dimanche qui comble les vœux de tous les gourmets. Et un bon p'tit déj tous les matins du mercredi au vendredi.</p>
+          <p class="chalk-note">Fait maison, avec amour.</p>
+        </div>
+        <div class="split__media reveal">
+          <img src="assets/img/salle-interieur.jpg" alt="La salle du Bluebird : chaises bistrot en bois courbé, tables en marbre, colonne de cuivre et murs bleu pétrole" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- À toute heure -->
+    <section class="section section--tight" style="padding-top: 0;">
+      <div class="container">
+        <span class="eyebrow">À toute heure</span>
+        <h2 class="section__title">Du p'tit déj au dernier cocktail</h2>
+        <div class="card-row">
+          <a class="offer-card reveal" href="menu.html">
+            <div class="offer-card__media"><img src="assets/img/burrata-table-marbre.jpg" alt="Burrata aux tomates anciennes et deux verres de rosé sur une table en marbre" loading="lazy"></div>
+            <div class="offer-card__body">
+              <span class="offer-card__when">Lunch 12:00 – 14:00 · Dinner 19:00 – 22:00</span>
+              <h3>La carte</h3>
+              <p>Burgers maison, buddha bowl, saumon grillé, raviolis ricotta-épinards… et des desserts faits maison.</p>
+              <span class="offer-card__more">Voir le menu →</span>
+            </div>
+          </a>
+          <a class="offer-card reveal" href="brunch.html">
+            <div class="offer-card__media"><img src="assets/img/brunch-pancakes-saumon.jpg" alt="Assiette de brunch : pancakes, saumon fumé, avocat, œufs au plat et salade fraîche" loading="lazy"></div>
+            <div class="offer-card__body">
+              <span class="offer-card__when">Samedi &amp; dimanche 10:00 – 15:00</span>
+              <h3>Le brunch</h3>
+              <p>Pancakes, œufs bénédictes, french toasts, Bluebird breakfast — l'incontournable du week-end lausannois.</p>
+              <span class="offer-card__more">Voir la carte brunch →</span>
+            </div>
+          </a>
+          <a class="offer-card reveal" href="evenements.html">
+            <div class="offer-card__media"><img src="assets/img/bar-bouteilles.jpg" alt="Le grand bar du Bluebird et ses étagères de spiritueux, prêts pour l'apéro" loading="lazy"></div>
+            <div class="offer-card__body">
+              <span class="offer-card__when">Le soir, jusqu'à minuit</span>
+              <h3>Bar &amp; événements</h3>
+              <p>Vins, cocktails et soirées : anniversaires, repas d'affaires, sorties d'entreprise, événements festifs et musicaux.</p>
+              <span class="offer-card__more">Organiser un événement →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horaires & infos pratiques -->
+    <section class="section section--green on-dark">
+      <div class="container split">
+        <div class="chalkboard reveal">
+          <h2 class="chalkboard__title">Nos horaires</h2>
+          <table class="hours-table">
+            <tbody>
+              <tr class="is-closed"><th scope="row">Lundi</th><td>fermé</td></tr>
+              <tr class="is-closed"><th scope="row">Mardi</th><td>fermé</td></tr>
+              <tr><th scope="row">Mercredi – Vendredi</th><td>10:00 – 00:00</td></tr>
+              <tr class="is-brunch"><th scope="row">Samedi</th><td>10:00 – 00:00 · brunch 10:00 – 15:00</td></tr>
+              <tr class="is-brunch"><th scope="row">Dimanche</th><td>10:00 – 15:00 · brunch</td></tr>
+            </tbody>
+          </table>
+          <p class="carte__note" style="color: var(--petrol-300);">P'tit déj du mercredi au vendredi, 10:00 – 11:30.</p>
+        </div>
+        <div class="reveal">
+          <span class="eyebrow eyebrow--on-dark">Infos pratiques</span>
+          <h2 class="section__title">On vous attend rue Centrale</h2>
+          <div class="info-strip" style="grid-template-columns: 1fr; gap: var(--sp-5);">
+            <div class="info-strip__item">
+              <hr class="copper-rule" aria-hidden="true">
+              <div>
+                <h3>Réserver</h3>
+                <p><a href="https://bookings.zenchef.com/results?rid=365057&amp;pid=1001" rel="noopener">Réservation en ligne</a> ou au <a href="tel:+41213115760">021 311 57 60</a></p>
+              </div>
+            </div>
+            <div class="info-strip__item">
+              <hr class="copper-rule" aria-hidden="true">
+              <div>
+                <h3>Venir</h3>
+                <p>Rue Centrale 29, 1003 Lausanne<br>Métro Bessières à 50 m · Parking Rôtillon à 30 m · Flon à 5 min</p>
+              </div>
+            </div>
+            <div class="info-strip__item">
+              <hr class="copper-rule" aria-hidden="true">
+              <div>
+                <h3>Suivre</h3>
+                <p><a href="https://www.instagram.com/bluebird_cafe_lausanne/" rel="noopener">@bluebird_cafe_lausanne</a> sur Instagram</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Événements teaser -->
+    <section class="section">
+      <div class="container split split--flip">
+        <div class="reveal">
+          <span class="eyebrow">Privatisation &amp; soirées</span>
+          <h2 class="section__title">Le Bluebird, votre salle de fête</h2>
+          <p>Repas d'affaires, sortie d'entreprise, anniversaire, baptême — ou simplement entre amis : réservez vos soirées au Bluebird, événements festifs et musicaux compris.</p>
+          <a class="btn btn--ghost-dark" href="evenements.html">Organiser un événement</a>
+        </div>
+        <div class="split__media reveal">
+          <img src="assets/img/toast-vin-terrasse.jpg" alt="Deux verres de vin rouge trinqués devant la vitrine du café, planche apéro sur la table" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <img src="assets/img/logo-script.png" alt="Bluebird Café" width="150" height="74" loading="lazy">
+          <p>Café-restaurant-bar au cœur de Lausanne. Cuisine méditerranéenne « comme à la maison », brunch le week-end et cocktails le soir.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li><a href="tel:+41213115760">021 311 57 60</a></li>
+            <li><a href="mailto:welcome@bluebirdcafe.ch">welcome@bluebirdcafe.ch</a></li>
+            <li><a href="https://www.instagram.com/bluebird_cafe_lausanne/" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Adresse</h2>
+          <ul>
+            <li>Rue Centrale 29<br>1003 Lausanne</li>
+            <li><a href="https://goo.gl/maps/nmD68QHrjp54F7yd8" rel="noopener">Itinéraire</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Horaires</h2>
+          <ul>
+            <li>Lun – Mar : fermé</li>
+            <li>Mer – Sam : 10:00 – 00:00</li>
+            <li>Dim : 10:00 – 15:00</li>
+            <li>Brunch : sam &amp; dim 10:00 – 15:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>© 2026 Bluebird Café — Tous droits réservés</p>
+        <p><a href="design-system.html">Design system</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
